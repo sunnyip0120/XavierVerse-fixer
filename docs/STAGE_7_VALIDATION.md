@@ -1,5 +1,7 @@
 # Stage 7 測試與驗證
 
+> 後續更新 — 使用者確認所有測試通過，v1.0.0 已轉為正式 Release。T20、T21 按使用者人工確認記為 PASS，總計 34 項 PASS，功能為 Validated。詳見[驗收確認](ACCEPTANCE_CONFIRMATION.md)。下方保留當時記錄。
+
 **XVF-001 仍為 Pending Validation。** T01–T34 中，27 項在表列範圍內 PASS，7 項 NOT TESTED。原版客戶端及多人連線尚未驗證。下表將伺服器模擬和真人操作分開記錄，不能據此宣稱已完成實機驗收。
 
 ## 環境及建置

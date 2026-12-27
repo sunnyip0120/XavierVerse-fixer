@@ -1,5 +1,7 @@
 # v1.0.0 發布記錄
 
+> 後續更新 — 使用者確認所有測試通過，v1.0.0 已轉為正式 Release。T20、T21 按使用者人工確認記為 PASS，總計 34 項 PASS，功能為 Validated。詳見[驗收確認](ACCEPTANCE_CONFIRMATION.md)。下方保留當時記錄。
+
 已在 [sunnyip0120/XavierVerse-fixer](https://github.com/sunnyip0120/XavierVerse-fixer) 建立 Private Repository，原始碼及文件已 Push 至 main。
 
 [v1.0.0 Pre-release](https://github.com/sunnyip0120/XavierVerse-fixer/releases/tag/v1.0.0) 已發布，附上 JAR 及 SHA-256 校驗檔。發布前逐一核對 GitHub 附件的名稱、大小及服務端 SHA-256 摘要。

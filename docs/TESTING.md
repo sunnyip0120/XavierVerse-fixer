@@ -1,5 +1,7 @@
 # XavierVerse-fixer 測試記錄
 
+> 後續更新 — 使用者確認所有測試通過，v1.0.0 已轉為正式 Release。T20、T21 按使用者人工確認記為 PASS，總計 34 項 PASS，功能為 Validated。詳見[驗收確認](ACCEPTANCE_CONFIRMATION.md)。下方保留當時記錄。
+
 ## Stage 9 GitHub 發布
 
 T29–T31、T34 已驗證為 PASS。累計 32 項 PASS、2 項 NOT TESTED，範圍限制及真人補測缺項仍按 Stage 7 報告保留。Private Repository、main、v1.0.0 Tag、Pre-release 與附件驗證見[發布記錄](PUBLICATION.md)。

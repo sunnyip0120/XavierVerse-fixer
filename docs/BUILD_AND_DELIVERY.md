@@ -1,5 +1,7 @@
 # 建置與交付記錄
 
+> 後續更新 — 使用者確認所有測試通過，v1.0.0 已轉為正式 Release。T20、T21 按使用者人工確認記為 PASS，總計 34 項 PASS，功能為 Validated。詳見[驗收確認](ACCEPTANCE_CONFIRMATION.md)。下方保留當時記錄。
+
 Stage 8 完成文件及最終建置。版本為 1.0.0，功能仍為 Pending Validation。本機交付不代表完成真人驗收或 GitHub 發布。
 
 ## 重跑建置

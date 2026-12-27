@@ -1,4 +1,4 @@
-# XavierVerse-fixer v1.0.0 — Pre-release
+# XavierVerse-fixer v1.0.0
 
 Minecraft 1.21.1 伺服器端 Fabric Mod，提供預設開啟的 XVF-001 農田保護。玩家跳躍或跌落時保留農田，跌落傷害及其他生物踩踏沿用原版行為。
 
@@ -11,11 +11,9 @@ Minecraft 1.21.1 伺服器端 Fabric Mod，提供預設開啟的 XVF-001 農田�
 - 兩個存檔、三個維度，保護 ON 時 480 次模擬跳躍均保留農田，8 格跌落血量由 20 降至 15，與對照一致。
 - 配置熱重載、重啟持久化及儲存失敗時的狀態一致性通過。
 
-## 尚待驗證
+## 人工驗收
 
-XVF-001 維持 **Pending Validation**。原版 1.21.1 客戶端連線、真人多人同步、真人移動與權限及 Tab 畫面、村民耕作與繁殖、其他 Mod 組合尚待驗證。模擬玩家結果不代表完成真人驗收。補測步驟見 [Stage 7 報告](STAGE_7_VALIDATION.md)。
-
-此版本適合隔離測試，尚未通過完整實機驗收。
+使用者確認所有測試通過，並已將本版轉為正式 Release。XVF-001 狀態為 **Validated**。人工確認沒有另附逐項日誌，本次沒有由 AI 重跑真人測試。詳見[驗收確認](ACCEPTANCE_CONFIRMATION.md)。其他 Mod 組合仍應按環境驗證。
 
 ## 附件
 

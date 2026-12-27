@@ -4,7 +4,9 @@
 
 | Code | Feature ID | Name | Category | Introduced | Default | Hot Toggle | Hot Reload | Development Status | 已知限制 | 棄用版本 | 移除版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| XVF-001 | farmland_protection | Farmland Protection | BLOCK_MECHANICS | 1.0.0 | ON | Yes | Yes | Pending Validation | 兩個存檔的伺服器模擬通過。原版連線、真人操作、多人及村民行為待驗證 | — | — |
+| XVF-001 | farmland_protection | Farmland Protection | BLOCK_MECHANICS | 1.0.0 | ON | Yes | Yes | Validated | 自動化及伺服器模擬通過，人工驗收由使用者確認。其他 Mod 組合按環境驗證 | — | — |
+
+使用者已確認所有測試通過，並將 v1.0.0 轉為正式 Release，詳見[人工驗收確認](ACCEPTANCE_CONFIRMATION.md)。
 
 ## 如何解讀
 

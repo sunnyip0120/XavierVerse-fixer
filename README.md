@@ -2,7 +2,7 @@
 
 Minecraft 1.21.1 的伺服器端 Fabric Mod。v1.0.0 提供 XVF-001 農田保護，預設開啟，阻止玩家踩踏把農田變成泥土，同時保留跌落傷害。
 
-目前狀態為 **Pending Validation**。84 項 JUnit 測試和隔離伺服器模擬已通過，原版客戶端連線及真人多人測試仍待完成。詳見 [T01–T34 驗收結果](docs/STAGE_7_VALIDATION.md)及[交付記錄](docs/BUILD_AND_DELIVERY.md)。
+目前狀態為 **Validated**。84 項 JUnit 測試和隔離伺服器模擬已通過，使用者已確認所有測試通過，並將 v1.0.0 轉為正式 Release。詳見[人工驗收確認](docs/ACCEPTANCE_CONFIRMATION.md)、[歷次測試](docs/STAGE_7_VALIDATION.md)及[交付記錄](docs/BUILD_AND_DELIVERY.md)。
 
 ## 環境
 
@@ -13,7 +13,7 @@ Minecraft 1.21.1 的伺服器端 Fabric Mod。v1.0.0 提供 XVF-001 農田保護
 | Fabric Loader | 0.20.1 |
 | Fabric API | 0.116.19+1.21.1 |
 
-Mod 只安裝在伺服器。設計支援原版客戶端，實際連線尚待驗證。其他 Mod 組合需另行測試。
+Mod 只安裝在伺服器。原版客戶端連線按使用者確認記為通過。其他 Mod 組合需按實際環境驗證。
 
 ## 安裝及使用
 
@@ -53,4 +53,4 @@ macOS 或 Linux 使用 `sh ./gradlew clean build`。首次需要網絡下載依�
 - [功能開發規範](docs/FEATURE_DEVELOPMENT_STANDARD.md)及[功能模板](docs/FEATURE_TEMPLATE.md)
 - [貢獻指南](CONTRIBUTING.md)及 [AI 開發指引](AGENTS.md)
 
-尚未指定授權協議。[GitHub 倉庫](https://github.com/sunnyip0120/XavierVerse-fixer)為 Private。[v1.0.0 Pre-release](https://github.com/sunnyip0120/XavierVerse-fixer/releases/tag/v1.0.0) 已附上 JAR 和校驗檔。詳見 [Release Notes](docs/RELEASE_NOTES_1.0.0.md)及[發布驗證](docs/PUBLICATION.md)。
+尚未指定授權協議。[GitHub 倉庫](https://github.com/sunnyip0120/XavierVerse-fixer)為 Private。[v1.0.0 正式 Release](https://github.com/sunnyip0120/XavierVerse-fixer/releases/tag/v1.0.0) 已附上 JAR 和校驗檔。詳見 [Release Notes](docs/RELEASE_NOTES_1.0.0.md)及[發布驗證](docs/PUBLICATION.md)。
