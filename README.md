@@ -53,4 +53,4 @@ macOS 或 Linux 使用 `sh ./gradlew clean build`。首次需要網絡下載依�
 - [功能開發規範](docs/FEATURE_DEVELOPMENT_STANDARD.md)及[功能模板](docs/FEATURE_TEMPLATE.md)
 - [貢獻指南](CONTRIBUTING.md)及 [AI 開發指引](AGENTS.md)
 
-尚未指定授權協議。[GitHub 倉庫](https://github.com/sunnyip0120/XavierVerse-fixer)為 Private。v1.0.0 的發布說明見 [Pre-release Notes](docs/RELEASE_NOTES_1.0.0.md)，發布進度另行核對。
+尚未指定授權協議。[GitHub 倉庫](https://github.com/sunnyip0120/XavierVerse-fixer)為 Private。[v1.0.0 Pre-release](https://github.com/sunnyip0120/XavierVerse-fixer/releases/tag/v1.0.0) 已附上 JAR 和校驗檔。詳見 [Release Notes](docs/RELEASE_NOTES_1.0.0.md)及[發布驗證](docs/PUBLICATION.md)。

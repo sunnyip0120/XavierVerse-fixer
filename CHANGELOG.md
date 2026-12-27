@@ -1,8 +1,10 @@
 # 更新記錄
 
-## 1.0.0 — 待發布
+## 1.0.0 — Pre-release
 
 本版仍為 Pending Validation，尚未完成原版客戶端及真人多人驗收。
+
+已發布至 Private Repository，附件包含 remapped JAR 與 SHA-256 檔。詳見[發布記錄](docs/PUBLICATION.md)。
 
 ### 新增
 

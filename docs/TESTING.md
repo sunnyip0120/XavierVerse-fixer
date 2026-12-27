@@ -1,5 +1,9 @@
 # XavierVerse-fixer 測試記錄
 
+## Stage 9 GitHub 發布
+
+T29–T31、T34 已驗證為 PASS。累計 32 項 PASS、2 項 NOT TESTED，範圍限制及真人補測缺項仍按 Stage 7 報告保留。Private Repository、main、v1.0.0 Tag、Pre-release 與附件驗證見[發布記錄](PUBLICATION.md)。
+
 ## Stage 8 最終建置與交付
 
 最終離線 clean build 及 84 項 JUnit 測試均為 PASS。交付 JAR 與 SHA-256 檔已逐位元組核對，T33 為 PASS。Stage 7 表格保留當時的結果，加入 Stage 8 後目前合計 28 項 PASS、6 項 NOT TESTED。真人連線、多人及 GitHub 項目仍待驗證。建置、校驗與交付範圍見[交付記錄](BUILD_AND_DELIVERY.md)。

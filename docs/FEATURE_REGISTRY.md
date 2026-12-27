@@ -20,5 +20,6 @@
 | Stage 6 | XVF-001 | 已接入註冊表、配置、指令和 Mixin。詳見[功能規格](FEATURES.md)及[測試結果](TESTING.md)。 |
 | Stage 7 | XVF-001 | 驗證模擬玩家移動及扣血、作物收割、指令權限、存檔與配置錯誤處理。詳見[驗證報告及補測步驟](STAGE_7_VALIDATION.md)。 |
 | Stage 8 | XVF-001 | 完成文件、最終建置與 SHA-256 交付校驗。保留 Pending Validation，詳見[交付記錄](BUILD_AND_DELIVERY.md)。 |
+| Stage 9 | XVF-001 | 已 Push 至 Private Repository，發布附 JAR 和校驗檔的 v1.0.0 Pre-release。保留 Pending Validation，詳見[發布記錄](PUBLICATION.md)。 |
 
 改名時保留編號，記錄舊名與新名。棄用或移除時保留原列，填上相應版本並補記原因、遷移方法及受影響的 ID。歷史編號和 ID 永不挪給其他功能。
